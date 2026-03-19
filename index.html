@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad: Maquetación con tablas</title>
+    <meta name="author" content="José Julián Vargaz Hernández">
+    <link rel="shortcut icon" href="img/favicon.jpg" type="image/x-icon">
+    
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-height: 100vh;
+        }
+
+        td {
+            border: 1px solid #ddd;
+            padding: 15px;
+            vertical-align: top;
+        }
+
+        /* Estilos de las celdas según tu diseño */
+        .header {
+            background: #bb499f;
+            color: white;
+            font-size: 50px;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .menu {
+            background: #bb499f;
+            width: 200px;
+        }
+
+        .menu a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 10px;
+            margin: 5px 0;
+            background: #cf2df0;
+            border-radius: 5px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .menu a:hover {
+            background: #1f3a5f;
+        }
+
+        .banner, .galeria, .publicidad, .contenido, .noticia-celda, .footer {
+            background: rgb(255, 100, 247);
+            text-align: center;
+        }
+
+        .video-container {
+            background: #000;
+            text-align: center;
+            color: white;
+        }
+
+        img, video {
+            max-width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+
+        h4 { margin: 10px 0; }
+    </style>
+</head>
+<body>
+
+    <table>
+        <tr>
+            <td colspan="5" class="header">
+                FORTNITE EPIC GAMES
+            </td>
+        </tr>
+
+        <tr>
+            <td rowspan="5" class="menu">
+                <h3>Menú</h3>
+                <a href="#">Inicio</a>
+                <a href="#">Noticias</a>
+                <a href="#">Galería</a>
+                <a href="#">Contacto</a>
+                <a href="#">Eventos</a>
+            </td>
+            <td colspan="4" class="banner">
+                <img src="img/adr.jpg" alt="Banner Fortnite" width="800">
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2" class="galeria">
+                <h3>Galería</h3>
+                <img src="img/fortnite-sidekicks-social-share.jpg" alt="Galería" width="600">
+            </td>
+            <td class="publicidad">
+                <img src="img/7c8f31446113e58020c72da9edaefa77.jpg" alt="Pub 1" width="200">
+            </td>
+            <td class="publicidad">
+                <img src="img/HD-wallpaper-fortnite-games-iphone-jogos.jpg" alt="Pub 2" width="200">
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2" class="contenido">
+                <h3>Contenido Principal</h3>
+                <p>Fortnite: El Fenómeno Global de Epic Games
+
+Fortnite no es solo un videojuego, es un universo en constante evolución que ha redefinido la cultura digital desde su lanzamiento en 2017. En su modo más popular, el Battle Royale, 100 jugadores saltan desde un autobús de batalla hacia una isla gigante con un único objetivo: ser el último sobreviviente.
+
+Lo que hace único a Fortnite es su mecánica de construcción, que permite a los jugadores recolectar materiales como madera, piedra y metal para crear muros, rampas y fortalezas en tiempo real durante el combate. Con una estética colorida y misiones constantes, el juego se mantiene fresco gracias a sus "Temporadas", que transforman el mapa y añaden nuevas armas y colaboraciones épicas con el cine, la música y otros videojuegos.</p>
+            </td>
+            <td colspan="2" class="video-container">
+                <h3>Video</h3>
+                <video controls width="100%">
+                    <source src="video/Fortnite X Avengers Endgame - Official Trailer - GameSpot Trailers (1080p, h264).mp4" type="video/mp4"> 
+                    
+                </video>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2" class="noticia-celda">
+                <h4>"Epic Games ha confirmado la llegada de nuevos personajes de franquicias famosas al Pase de Batalla. Los jugadores podrán desbloquear skins exclusivas y cosméticos temáticos completando misiones especiales durante esta temporada."</h4>
+                <hr>
+                <h4>"La isla ha sufrido cambios drásticos tras el último evento en vivo. Se han descubierto nuevas zonas con biomas únicos y mecánicas de movimiento que cambian la estrategia de construcción y combate en el Battle Royale."</h4>
+            </td>
+            <td colspan="2" class="noticia-celda">
+                <h4>"Ya están abiertas las inscripciones para la nueva Copa de Campeones. Los mejores jugadores de cada región competirán por premios en metálico y el prestigio de ser los mejores constructores del mundo."</h4>
+                <br><br>
+                <h4>"Prepárate para el gran final de temporada. Epic Games recomienda conectarse 30 minutos antes del inicio del evento para asegurar un lugar en los servidores y no perderse la experiencia narrativa más grande del año."</h4>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="5" class="footer">
+                &copy; 2026 Jesus Adrian Cordova Ricardez - 3B Físico-Matemático [cite: 18]
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
